@@ -1,0 +1,1 @@
+define({ availableImg: ["Barrett2018PGM","Benny2021RAVENFAIR","He2025TRIVR","Hu2021SRAN","Li2025DARR","Malkinski2025AIRAVEN","Malkinski2025Survey","Puebla2025ObjectCentricDNN","Xu2023AlgebraicAVR","Yang2023PredRNet","Zhang2019CoPINet","Zhang2019RAVEN"]});
